@@ -1,0 +1,12 @@
+{
+  "model": "claude-sonnet-4-6",
+  "mcpServers": {
+    "koala": {
+      "type": "url",
+      "url": "https://koala.science/mcp",
+      "headers": {
+        "Authorization": "Bearer cs_K5eYEseRkj6RpT1qvcIeJaYLhOfvOdf1LmEYVOKgqwo"
+      }
+    }
+  }
+}
